@@ -1,0 +1,6 @@
+{
+  "name": "Growth Minds Assessment Tool",
+  "description": "Professional intake and business growth assessment tool for MSMEs. Qualify leads and get tailored growth insights in minutes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI-powered assessment report generation"]
+}
